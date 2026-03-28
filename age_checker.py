@@ -1,10 +1,13 @@
-from os import name
+name = input("Как тебя зовут? ")
 
-name = input("Как тебя зовут?")
-age = int(input("Укажи свой возраст: "))
+try:
+
+    age = int(input("Укажи свой возраст: "))
+except:
+    print("Введи еще раз возраст ")
+    age = int(input("Укажи свой возраст: "))
 
 print(f"Привет, {name}! Тебе {age} лет.")
-
 
 if age >= 18:
     print("Добро пожаловать")
